@@ -3,11 +3,11 @@
 set -euo pipefail
 
 APP_NAME="Standup"
-BUNDLE_ID="com.mert.standup-widget"
+BUNDLE_ID="local.standup-widget"
 APP_DIR="$HOME/Applications/${APP_NAME}.app"
 CONTENTS="$APP_DIR/Contents"
 MACOS="$CONTENTS/MacOS"
-PLIST_LABEL="com.mert.standup-generate"
+PLIST_LABEL="local.standup-generate"
 PLIST_PATH="$HOME/Library/LaunchAgents/${PLIST_LABEL}.plist"
 CLAUDE_PATH="$HOME/.local/bin/claude"
 WORK_DIR="$HOME/dev/cypher-backend-core"
@@ -31,7 +31,7 @@ cat > "$CONTENTS/Info.plist" << 'PLIST'
 <plist version="1.0">
 <dict>
     <key>CFBundleIdentifier</key>
-    <string>com.mert.standup-widget</string>
+    <string>local.standup-widget</string>
     <key>CFBundleName</key>
     <string>Standup</string>
     <key>CFBundleDisplayName</key>
