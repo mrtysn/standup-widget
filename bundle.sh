@@ -4,7 +4,7 @@ set -euo pipefail
 
 APP_NAME="Standup"
 BUNDLE_ID="local.standup-widget"
-APP_DIR="$HOME/Applications/${APP_NAME}.app"
+APP_DIR="/Applications/personal/${APP_NAME}.app"
 CONTENTS="$APP_DIR/Contents"
 MACOS="$CONTENTS/MacOS"
 PLIST_LABEL="local.standup-generate"
